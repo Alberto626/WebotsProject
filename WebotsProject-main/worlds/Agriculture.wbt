@@ -6,12 +6,14 @@ EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/project
 IMPORTABLE EXTERNPROTO "../protos/TemperatureSensor.proto"
 EXTERNPROTO "../protos/SoilMoistureSensor.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/plants/protos/PottedTree.proto"
+EXTERNPROTO "../protos/SprinklerSystem.proto"
+EXTERNPROTO "../protos/PottedPlant.proto"
 
 WorldInfo {
 }
 Viewpoint {
-  orientation -0.2609465595430173 0.3227499987819849 0.9098018088292039 1.3241302307478027
-  position 1.4361807147535302 -0.8403068607840757 2.3288504005586814
+  orientation -0.21629193077561581 0.49811515098773373 0.839701790541037 0.7806398998410844
+  position 0.6597081971551383 -0.7315053049300001 2.3464483050411924
 }
 TexturedBackground {
 }
@@ -55,9 +57,6 @@ DEF bed_right Solid {
     }
   ]
   name "solid(51)"
-}
-DEF PLANT_1 PottedTree {
-  translation 2.32 1.26 0.51
 }
 PottedTree {
   translation 1.7 1.26 0.51
@@ -750,7 +749,19 @@ DEF GREENHOUSE_SENSOR TemperatureSensor {
   translation 0 1.87 1.32
 }
 DEF SOIL_SENSOR SoilMoistureSensor {
-  translation 0 0 0.16
+  translation 2.36 1.15 0.71
+}
+DEF PLANT_1 PottedPlant {
+  translation 2.43 1.07 0.53
+  name "potted tree(15)"
+  controller "TomatoSpawnerController"
+}
+SprinklerSystem {
+}
+SprinklerSystem {
+  translation -3.9804e-07 -0.15 2.15
+  rotation 0 0 1 3.14159
+  name "sprinkler(1)"
 }
 DEF IRRIGATION_SYSTEM Robot {
   controller "IrrigationController"

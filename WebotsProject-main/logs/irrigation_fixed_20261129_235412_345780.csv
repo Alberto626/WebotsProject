@@ -1,0 +1,3 @@
+simulation_time_s,controller_mode,temperature_c,air_humidity_percent,soil_index,ai_code,pump_command_on,cumulative_commanded_on_time_s,fixed_period_s,fixed_on_s,demo_plant_state,demo_stress_load_s,cumulative_applied_on_time_s,simulated_flow_l_per_min,estimated_simulated_water_l
+1.024,FIXED,25.1,59.7,470.48,,1,1.024,20.0,4.0,NORMAL,1.024,1.024,1.0,0.017067
+2.048,FIXED,25.3,59.3,490.32,,1,2.048,20.0,4.0,NORMAL,2.048,2.016,1.0,0.0336
