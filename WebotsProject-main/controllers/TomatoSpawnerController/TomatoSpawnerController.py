@@ -1,11 +1,6 @@
 """RedBallSpawner: spawns a red ball (Solid sphere) of random size on the plant
 every 30 simulated seconds.
 
-Set the plant's `controller` field to "RedBallSpawner" (scene tree or PROTO default).
-The plant must be a Robot with supervisor TRUE and an exposed `children` field
-(PottedTreeRobot / PottedPlantRobot / your edited PottedPlant).
-Uses only the standard library.
-
 Time is simulation time, so fast-forward spawns balls faster in real time.
 """
 import math
